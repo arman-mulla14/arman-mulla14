@@ -1,0 +1,105 @@
+{
+  "username": "arman-mulla14",
+  "shortName": "ARMAN",
+  "fullName": "Arman Mulla",
+  "role": "Full-Stack Web Developer · MCA Graduate",
+  "location": "Warananagar, India",
+  "photo": "profile/photo.jpg",
+  "photoCrop": {
+    "zoom": 1.35,
+    "offsetX": 0,
+    "offsetY": -0.06
+  },
+  "about": [
+    {
+      "message": "feat: building Warana Farmer App & full-stack portals",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "chore: exploring FastAPI, Flutter & cloud deployments",
+      "date": "This week"
+    },
+    {
+      "message": "ship: launched personal portfolio at armanmulla.in",
+      "date": "Sep 2026"
+    },
+    {
+      "message": "init: started full-stack web dev & Websoftera internship",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "HTML5",
+    "CSS",
+    "JavaScript",
+    "Angular",
+    "Flutter",
+    "Node.js",
+    "Express",
+    "Python",
+    "FastAPI",
+    "Flask",
+    "PHP",
+    "Laravel",
+    "MySQL",
+    "Firebase",
+    "Vercel",
+    "Postman"
+  ],
+  "projects": [
+    {
+      "name": "Warana Farmer App",
+      "url": "https://waranaapp2026.web.app/main",
+      "description": "Mobile-first agricultural platform built with Flutter and Firebase for local farmers.",
+      "language": "Dart",
+      "tags": ["Flutter", "Firebase", "Mobile"]
+    },
+    {
+      "name": "SACA Committee Portal",
+      "url": "https://sacacommittee.in/",
+      "description": "Student association portal managing campus announcements, events, and committee records.",
+      "language": "JavaScript",
+      "tags": ["Full-Stack", "Portal", "Web"]
+    },
+    {
+      "name": "MCA Attendance Manager",
+      "url": "https://mcaattendance.sacacommittee.in/",
+      "description": "Departmental attendance tracking and reporting web application for MCA cohorts.",
+      "language": "JavaScript",
+      "tags": ["Education", "Dashboard", "Web"]
+    },
+    {
+      "name": "Developer Portfolio",
+      "url": "https://armanmulla.in/home",
+      "description": "Personal portfolio showcasing full-stack web projects, stack, and internship experience.",
+      "language": "TypeScript",
+      "tags": ["Portfolio", "UI", "Web"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@_arman_2005a",
+      "url": "https://instagram.com/_arman_2005a",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@arman-mulla14",
+      "url": "https://github.com/arman-mulla14",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "/in/arman-mulla14",
+      "url": "https://linkedin.com/in/arman-mulla14/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "armanmulla.in",
+      "url": "https://armanmulla.in/",
+      "icon": "globe"
+    }
+  ]
+}

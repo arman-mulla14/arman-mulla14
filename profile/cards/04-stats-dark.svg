@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 360" width="630" height="360" role="img" aria-label="GitHub activity statistics towers">
+  <style><![CDATA[
+
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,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') format('woff2');}
+* { box-sizing: border-box; }
+.sq { transform-box: fill-box; transform-origin: center; }
+.pop-late { transform-box: fill-box; transform-origin: center; animation: fadeCard 12s ease infinite; }
+@keyframes fadeCard {
+  0%, 6% { opacity: 0; transform: translateY(4px); }
+  14%, 88% { opacity: 1; transform: translateY(0); }
+  94%, 100% { opacity: 0; transform: translateY(4px); }
+}
+
+@keyframes blk_0_0 {
+  0%, 1.00% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  3.50% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  5.00%, 88.00% { opacity: 1; transform: translateY(0) scale(1); }
+  92.00%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-0-0 { transform-box: fill-box; transform-origin: center; animation: blk_0_0 12s ease infinite; }
+
+@keyframes blk_0_1 {
+  0%, 2.10% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  4.60% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  6.10%, 88.00% { opacity: 1; transform: translateY(0) scale(1); }
+  92.00%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-0-1 { transform-box: fill-box; transform-origin: center; animation: blk_0_1 12s ease infinite; }
+
+@keyframes blk_0_2 {
+  0%, 3.20% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  5.70% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  7.20%, 88.00% { opacity: 1; transform: translateY(0) scale(1); }
+  92.00%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-0-2 { transform-box: fill-box; transform-origin: center; animation: blk_0_2 12s ease infinite; }
+
+@keyframes blk_0_3 {
+  0%, 4.30% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  6.80% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  8.30%, 88.00% { opacity: 1; transform: translateY(0) scale(1); }
+  92.00%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-0-3 { transform-box: fill-box; transform-origin: center; animation: blk_0_3 12s ease infinite; }
+
+@keyframes blk_0_4 {
+  0%, 5.40% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  7.90% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  9.40%, 88.00% { opacity: 1; transform: translateY(0) scale(1); }
+  92.00%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-0-4 { transform-box: fill-box; transform-origin: center; animation: blk_0_4 12s ease infinite; }
+
+@keyframes blk_0_5 {
+  0%, 6.50% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  9.00% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  10.50%, 88.00% { opacity: 1; transform: translateY(0) scale(1); }
+  92.00%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-0-5 { transform-box: fill-box; transform-origin: center; animation: blk_0_5 12s ease infinite; }
+
+@keyframes blk_0_6 {
+  0%, 7.60% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  10.10% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  11.60%, 88.00% { opacity: 1; transform: translateY(0) scale(1); }
+  92.00%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-0-6 { transform-box: fill-box; transform-origin: center; animation: blk_0_6 12s ease infinite; }
+
+@keyframes blk_0_7 {
+  0%, 8.70% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  11.20% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  12.70%, 88.00% { opacity: 1; transform: translateY(0) scale(1); }
+  92.00%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-0-7 { transform-box: fill-box; transform-origin: center; animation: blk_0_7 12s ease infinite; }
+
+@keyframes blk_0_8 {
+  0%, 9.80% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  12.30% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  13.80%, 88.00% { opacity: 1; transform: translateY(0) scale(1); }
+  92.00%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-0-8 { transform-box: fill-box; transform-origin: center; animation: blk_0_8 12s ease infinite; }
+
+@keyframes num_0 {
+  0%, 13.90% { opacity: 0; transform: translateY(6px); }
+  17.90%, 88% { opacity: 1; transform: translateY(0); }
+  93%, 100% { opacity: 0; transform: translateY(6px); }
+}
+.tnum-0 { animation: num_0 12s ease infinite; }
+
+@keyframes blk_1_0 {
+  0%, 3.20% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  5.70% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  7.20%, 88.60% { opacity: 1; transform: translateY(0) scale(1); }
+  92.60%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-1-0 { transform-box: fill-box; transform-origin: center; animation: blk_1_0 12s ease infinite; }
+
+@keyframes blk_1_1 {
+  0%, 4.30% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  6.80% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  8.30%, 88.60% { opacity: 1; transform: translateY(0) scale(1); }
+  92.60%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-1-1 { transform-box: fill-box; transform-origin: center; animation: blk_1_1 12s ease infinite; }
+
+@keyframes blk_1_2 {
+  0%, 5.40% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  7.90% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  9.40%, 88.60% { opacity: 1; transform: translateY(0) scale(1); }
+  92.60%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-1-2 { transform-box: fill-box; transform-origin: center; animation: blk_1_2 12s ease infinite; }
+
+@keyframes blk_1_3 {
+  0%, 6.50% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  9.00% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  10.50%, 88.60% { opacity: 1; transform: translateY(0) scale(1); }
+  92.60%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-1-3 { transform-box: fill-box; transform-origin: center; animation: blk_1_3 12s ease infinite; }
+
+@keyframes blk_1_4 {
+  0%, 7.60% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  10.10% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  11.60%, 88.60% { opacity: 1; transform: translateY(0) scale(1); }
+  92.60%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-1-4 { transform-box: fill-box; transform-origin: center; animation: blk_1_4 12s ease infinite; }
+
+@keyframes num_1 {
+  0%, 11.70% { opacity: 0; transform: translateY(6px); }
+  15.70%, 88% { opacity: 1; transform: translateY(0); }
+  93%, 100% { opacity: 0; transform: translateY(6px); }
+}
+.tnum-1 { animation: num_1 12s ease infinite; }
+
+@keyframes blk_2_0 {
+  0%, 5.40% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  7.90% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  9.40%, 89.20% { opacity: 1; transform: translateY(0) scale(1); }
+  93.20%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-2-0 { transform-box: fill-box; transform-origin: center; animation: blk_2_0 12s ease infinite; }
+
+@keyframes blk_2_1 {
+  0%, 6.50% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  9.00% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  10.50%, 89.20% { opacity: 1; transform: translateY(0) scale(1); }
+  93.20%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-2-1 { transform-box: fill-box; transform-origin: center; animation: blk_2_1 12s ease infinite; }
+
+@keyframes blk_2_2 {
+  0%, 7.60% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  10.10% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  11.60%, 89.20% { opacity: 1; transform: translateY(0) scale(1); }
+  93.20%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-2-2 { transform-box: fill-box; transform-origin: center; animation: blk_2_2 12s ease infinite; }
+
+@keyframes blk_2_3 {
+  0%, 8.70% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  11.20% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  12.70%, 89.20% { opacity: 1; transform: translateY(0) scale(1); }
+  93.20%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-2-3 { transform-box: fill-box; transform-origin: center; animation: blk_2_3 12s ease infinite; }
+
+@keyframes num_2 {
+  0%, 12.80% { opacity: 0; transform: translateY(6px); }
+  16.80%, 88% { opacity: 1; transform: translateY(0); }
+  93%, 100% { opacity: 0; transform: translateY(6px); }
+}
+.tnum-2 { animation: num_2 12s ease infinite; }
+
+@keyframes blk_3_0 {
+  0%, 7.60% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  10.10% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  11.60%, 89.80% { opacity: 1; transform: translateY(0) scale(1); }
+  93.80%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-3-0 { transform-box: fill-box; transform-origin: center; animation: blk_3_0 12s ease infinite; }
+
+@keyframes blk_3_1 {
+  0%, 8.70% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  11.20% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  12.70%, 89.80% { opacity: 1; transform: translateY(0) scale(1); }
+  93.80%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-3-1 { transform-box: fill-box; transform-origin: center; animation: blk_3_1 12s ease infinite; }
+
+@keyframes blk_3_2 {
+  0%, 9.80% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  12.30% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  13.80%, 89.80% { opacity: 1; transform: translateY(0) scale(1); }
+  93.80%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-3-2 { transform-box: fill-box; transform-origin: center; animation: blk_3_2 12s ease infinite; }
+
+@keyframes blk_3_3 {
+  0%, 10.90% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  13.40% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  14.90%, 89.80% { opacity: 1; transform: translateY(0) scale(1); }
+  93.80%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-3-3 { transform-box: fill-box; transform-origin: center; animation: blk_3_3 12s ease infinite; }
+
+@keyframes blk_3_4 {
+  0%, 12.00% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  14.50% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  16.00%, 89.80% { opacity: 1; transform: translateY(0) scale(1); }
+  93.80%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-3-4 { transform-box: fill-box; transform-origin: center; animation: blk_3_4 12s ease infinite; }
+
+@keyframes blk_3_5 {
+  0%, 13.10% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  15.60% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  17.10%, 89.80% { opacity: 1; transform: translateY(0) scale(1); }
+  93.80%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-3-5 { transform-box: fill-box; transform-origin: center; animation: blk_3_5 12s ease infinite; }
+
+@keyframes num_3 {
+  0%, 17.20% { opacity: 0; transform: translateY(6px); }
+  21.20%, 88% { opacity: 1; transform: translateY(0); }
+  93%, 100% { opacity: 0; transform: translateY(6px); }
+}
+.tnum-3 { animation: num_3 12s ease infinite; }
+
+@keyframes blk_4_0 {
+  0%, 9.80% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  12.30% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  13.80%, 90.40% { opacity: 1; transform: translateY(0) scale(1); }
+  94.40%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-4-0 { transform-box: fill-box; transform-origin: center; animation: blk_4_0 12s ease infinite; }
+
+@keyframes blk_4_1 {
+  0%, 10.90% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  13.40% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  14.90%, 90.40% { opacity: 1; transform: translateY(0) scale(1); }
+  94.40%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-4-1 { transform-box: fill-box; transform-origin: center; animation: blk_4_1 12s ease infinite; }
+
+@keyframes blk_4_2 {
+  0%, 12.00% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  14.50% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  16.00%, 90.40% { opacity: 1; transform: translateY(0) scale(1); }
+  94.40%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-4-2 { transform-box: fill-box; transform-origin: center; animation: blk_4_2 12s ease infinite; }
+
+@keyframes blk_4_3 {
+  0%, 13.10% { opacity: 0; transform: translateY(-28px) scale(0.85); }
+  15.60% { opacity: 1; transform: translateY(2px) scale(1.03); }
+  17.10%, 90.40% { opacity: 1; transform: translateY(0) scale(1); }
+  94.40%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+}
+.blk-4-3 { transform-box: fill-box; transform-origin: center; animation: blk_4_3 12s ease infinite; }
+
+@keyframes num_4 {
+  0%, 17.20% { opacity: 0; transform: translateY(6px); }
+  21.20%, 88% { opacity: 1; transform: translateY(0); }
+  93%, 100% { opacity: 0; transform: translateY(6px); }
+}
+.tnum-4 { animation: num_4 12s ease infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+  ]]></style>
+  <rect x="0.5" y="0.5" width="629" height="359" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+  
+  <g>
+    <rect x="34" y="27" width="12" height="12" rx="3" fill="#FF5A5E"/>
+    <text x="56" y="38" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#FBF3EC">GITHUB STATS</text>
+    <g class="pop-late">
+      <rect x="492" y="22" width="102" height="24" rx="6" fill="#231214" stroke="#2E1A1C" stroke-width="1"/>
+      <rect x="500" y="30" width="8" height="8" rx="2" fill="#FF5A5E"/>
+      <text x="551" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#A98F8B">Sample data</text>
+    </g>
+    <line x1="34" y1="56" x2="596" y2="56" stroke="#2E1A1C" stroke-width="1"/>
+  </g>
+  <rect x="48" y="278" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="48" y="260" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="48" y="242" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="48" y="224" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="48" y="206" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="48" y="188" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="48" y="170" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="48" y="152" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="48" y="134" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="48" y="116" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="48" y="98" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect class="blk-0-0" x="48" y="278" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-0-1" x="48" y="260" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-0-2" x="48" y="242" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-0-3" x="48" y="224" width="68" height="14" rx="3" fill="#9A1218"/>
+<rect class="blk-0-4" x="48" y="206" width="68" height="14" rx="3" fill="#9A1218"/>
+<rect class="blk-0-5" x="48" y="188" width="68" height="14" rx="3" fill="#9A1218"/>
+<rect class="blk-0-6" x="48" y="170" width="68" height="14" rx="3" fill="#E1141A"/>
+<rect class="blk-0-7" x="48" y="152" width="68" height="14" rx="3" fill="#E1141A"/>
+<rect class="blk-0-8" x="48" y="134" width="68" height="14" rx="3" fill="#FF5A5E"/>
+
+      <text class="tnum-0" x="82" y="124" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#FBF3EC">486</text>
+      <text x="82" y="324" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#A98F8B">COMMITS</text>
+    
+<rect x="160" y="278" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="160" y="260" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="160" y="242" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="160" y="224" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="160" y="206" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="160" y="188" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="160" y="170" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="160" y="152" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="160" y="134" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="160" y="116" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="160" y="98" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect class="blk-1-0" x="160" y="278" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-1-1" x="160" y="260" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-1-2" x="160" y="242" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-1-3" x="160" y="224" width="68" height="14" rx="3" fill="#9A1218"/>
+<rect class="blk-1-4" x="160" y="206" width="68" height="14" rx="3" fill="#9A1218"/>
+
+      <text class="tnum-1" x="194" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#FBF3EC">29</text>
+      <text x="194" y="324" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#A98F8B">PRS</text>
+    
+<rect x="272" y="278" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="272" y="260" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="272" y="242" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="272" y="224" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="272" y="206" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="272" y="188" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="272" y="170" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="272" y="152" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="272" y="134" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="272" y="116" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="272" y="98" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect class="blk-2-0" x="272" y="278" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-2-1" x="272" y="260" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-2-2" x="272" y="242" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-2-3" x="272" y="224" width="68" height="14" rx="3" fill="#9A1218"/>
+
+      <text class="tnum-2" x="306" y="214" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#FBF3EC">16</text>
+      <text x="306" y="324" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#A98F8B">ISSUES</text>
+    
+<rect x="384" y="278" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="384" y="260" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="384" y="242" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="384" y="224" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="384" y="206" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="384" y="188" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="384" y="170" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="384" y="152" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="384" y="134" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="384" y="116" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="384" y="98" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect class="blk-3-0" x="384" y="278" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-3-1" x="384" y="260" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-3-2" x="384" y="242" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-3-3" x="384" y="224" width="68" height="14" rx="3" fill="#9A1218"/>
+<rect class="blk-3-4" x="384" y="206" width="68" height="14" rx="3" fill="#9A1218"/>
+<rect class="blk-3-5" x="384" y="188" width="68" height="14" rx="3" fill="#9A1218"/>
+
+      <text class="tnum-3" x="418" y="178" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#FBF3EC">54</text>
+      <text x="418" y="324" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#A98F8B">STARS</text>
+    
+<rect x="496" y="278" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="496" y="260" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="496" y="242" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="496" y="224" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="496" y="206" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="496" y="188" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="496" y="170" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="496" y="152" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="496" y="134" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="496" y="116" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect x="496" y="98" width="68" height="14" rx="3" fill="#24100F" opacity="0.5"/>
+<rect class="blk-4-0" x="496" y="278" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-4-1" x="496" y="260" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-4-2" x="496" y="242" width="68" height="14" rx="3" fill="#5A0D12"/>
+<rect class="blk-4-3" x="496" y="224" width="68" height="14" rx="3" fill="#9A1218"/>
+
+      <text class="tnum-4" x="530" y="214" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#FBF3EC">24</text>
+      <text x="530" y="324" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#A98F8B">REPOS</text>
+    
+
+</svg>
