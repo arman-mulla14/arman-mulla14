@@ -6,9 +6,9 @@
   "location": "Warananagar, India",
   "photo": "profile/photo.jpg",
   "photoCrop": {
-    "zoom": 1.35,
-    "offsetX": 0,
-    "offsetY": -0.06
+    "zoom": 2.18,
+    "offsetX": 0.01,
+    "offsetY": -0.185
   },
   "about": [
     {

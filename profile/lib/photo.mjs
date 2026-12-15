@@ -52,38 +52,56 @@ function medianChannel(values) {
 }
 
 function detectBackgroundMask(pixels, size) {
-  const borderPixels = [];
-  for (let x = 0; x < size; x += 1) {
-    borderPixels.push(pixels[x]); // top edge
-    if (x < 6 || x >= size - 6) {
-      borderPixels.push(pixels[(size - 1) * size + x]);
+  function sampleCorner(xStart, xEnd, yStart, yEnd) {
+    const samples = [];
+    for (let y = yStart; y < yEnd; y += 1) {
+      for (let x = xStart; x < xEnd; x += 1) {
+        const p = pixels[y * size + x];
+        if (p[3] >= 128) samples.push(p);
+      }
     }
+    if (!samples.length) return null;
+    return [
+      medianChannel(samples.map((p) => p[0])),
+      medianChannel(samples.map((p) => p[1])),
+      medianChannel(samples.map((p) => p[2]))
+    ];
   }
-  for (let y = 1; y < size - 1; y += 1) {
-    borderPixels.push(pixels[y * size]);
-    borderPixels.push(pixels[y * size + (size - 1)]);
+
+  function isNeutralLight(p) {
+    const lum = 0.2126 * p[0] + 0.7152 * p[1] + 0.0722 * p[2];
+    const maxC = Math.max(p[0], p[1], p[2]);
+    const minC = Math.min(p[0], p[1], p[2]);
+    const chroma = maxC - minC;
+    return lum >= 145 && chroma <= 42;
   }
 
-  const opaqueBorder = borderPixels.filter((p) => p[3] >= 128);
-  const bgColor = opaqueBorder.length
-    ? [
-        medianChannel(opaqueBorder.map((p) => p[0])),
-        medianChannel(opaqueBorder.map((p) => p[1])),
-        medianChannel(opaqueBorder.map((p) => p[2]))
-      ]
-    : [255, 255, 255];
+  // Sample left-upper and right-upper corners independently so two-tone backgrounds
+  // (e.g. bright window on one side, office wall on the other) both clear cleanly.
+  const seeds = [
+    sampleCorner(0, 4, 0, 5),
+    sampleCorner(size - 4, size, 0, 5),
+    sampleCorner(Math.floor(size * 0.4), Math.floor(size * 0.6), 0, 2)
+  ].filter((c) => c && isNeutralLight(c));
 
-  const distances = opaqueBorder.map((p) => colorDistance(p, bgColor)).sort((a, b) => a - b);
-  const spread = distances[Math.floor(distances.length * 0.85)] || 0;
-  const threshold = Math.max(24, Math.min(58, spread * 2.2 + 24));
+  if (!seeds.length) {
+    const fallback = sampleCorner(0, size, 0, 2);
+    if (fallback) seeds.push(fallback);
+  }
 
+  const threshold = 44;
   const mask = new Uint8Array(size * size);
   const queue = [];
 
+  function matchesBackground(p) {
+    if (p[3] < 128) return true;
+    if (!isNeutralLight(p)) return false;
+    return seeds.some((bg) => colorDistance(p, bg) <= threshold);
+  }
+
   function trySeed(idx) {
     if (mask[idx]) return;
-    const p = pixels[idx];
-    if (p[3] < 128 || colorDistance(p, bgColor) <= threshold) {
+    if (matchesBackground(pixels[idx])) {
       mask[idx] = 1;
       queue.push(idx);
     }
@@ -91,19 +109,20 @@ function detectBackgroundMask(pixels, size) {
 
   for (let x = 0; x < size; x += 1) {
     trySeed(x);
-    trySeed((size - 1) * size + x);
   }
-  for (let y = 1; y < size - 1; y += 1) {
+  const maxSideY = Math.floor(size * 0.85);
+  for (let y = 1; y < maxSideY; y += 1) {
     trySeed(y * size);
     trySeed(y * size + (size - 1));
   }
 
-  // Flood-fill only from edges so light skin/eyes inside the face are never punched out.
+  // Flood-fill only from top/upper-side edges so bright skin & shirt collar stay intact.
   let head = 0;
   while (head < queue.length) {
     const idx = queue[head++];
     const x = idx % size;
     const y = Math.floor(idx / size);
+    const p = pixels[idx];
     const neighbors = [];
     if (x > 0) neighbors.push(idx - 1);
     if (x < size - 1) neighbors.push(idx + 1);
@@ -112,8 +131,8 @@ function detectBackgroundMask(pixels, size) {
 
     for (const nIdx of neighbors) {
       if (mask[nIdx]) continue;
-      const p = pixels[nIdx];
-      if (p[3] < 128 || colorDistance(p, bgColor) <= threshold) {
+      const np = pixels[nIdx];
+      if (matchesBackground(np) || (isNeutralLight(np) && colorDistance(np, p) <= 22)) {
         mask[nIdx] = 1;
         queue.push(nIdx);
       }
