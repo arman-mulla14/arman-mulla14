@@ -252,7 +252,7 @@
       <g class="leg-1">
         <rect x="304" y="136" width="16" height="16" rx="4" fill="#E1141A"/>
         <text x="330" y="149" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#FBF3EC">HTML</text>
-        <text x="594" y="149" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#A98F8B">21.1%</text>
+        <text x="594" y="149" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#A98F8B">21.2%</text>
         <line x1="304" y1="163" x2="594" y2="163" stroke="#2E1A1C" stroke-width="1"/>
       </g>
     
@@ -268,7 +268,7 @@
       <g class="leg-3">
         <rect x="304" y="224" width="16" height="16" rx="4" fill="#6B1015"/>
         <text x="330" y="237" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#FBF3EC">Python</text>
-        <text x="594" y="237" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#A98F8B">10.0%</text>
+        <text x="594" y="237" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#A98F8B">9.9%</text>
         <line x1="304" y1="251" x2="594" y2="251" stroke="#2E1A1C" stroke-width="1"/>
       </g>
     
